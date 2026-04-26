@@ -1,0 +1,562 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITLA | Instituto Tecnológico de Las Américas</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/hover.css/2.3.1/css/hover-min.css">
+    <link href="https://fonts.googles.com/css2?family=Lexend:wght@200;300;400;600&display=swap" rel="stylesheet">
+
+</head>
+<body class="bg-white text-dark">
+    
+
+    <!-- NAVBAR -->
+ <nav class="navbar navbar-expand-lg navbar-dark bg-primary border-bottom border-2 sticky-top shadow-sm py-2">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <img src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png" alt="ITLA" height="50">
+    </a>
+
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        </ul>
+
+      <div class="ms-lg-3 d-flex align-items-center position-relative col-12 col-lg-4 w-100">
+        <div class="input-group">
+          <input type="text" 
+                 class="form-control form-control-sm rounded-pill border-light-subtle bg-white ps-4" 
+                 placeholder="¿Qué quieres buscar?" 
+                 aria-label="Buscar">
+          
+          <button class="btn btn-light border-light-subtle rounded-pill position-absolute end-0 h-100 px-3 z-3" type="button">
+            <i class="bi bi-search text-primary"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+
+    <!-- botones -->
+<nav class="navbar navbar-expand-xl navbar-light bg-white shadow-sm border-bottom sticky-top py-3">
+  <div class="container-fluid px-lg-5">
+    
+    <button class="navbar-toggler border-0 mx-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navItla">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-center" id="navItla">
+      
+      <ul class="navbar-nav align-items-center gap-1">
+        
+        <li class="nav-item">
+          <a class="nav-link fw-bold text-danger px-3 link-primary" href="index.html">Inicio</a>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle fw-semibold text-dark px-2 link-primary" href="#" role="button" data-bs-toggle="dropdown">
+            Sobre ITLA
+          </a>
+          <ul class="dropdown-menu border-0 shadow-lg rounded-4 p-2 mt-2">
+            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="quienes-somos.html">Quiénes somos</a></li>
+            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="historia.html">Historia</a></li>
+            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Organigrama</a></li>
+            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="rectoria.html">Rectoría</a></li>
+            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Vicerrectoría</a></li>
+            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Marco Legal</a></li>
+            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Normativas académicas</a></li>
+            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="calidad-de-gestion.html">Calidad de la gestion</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle fw-semibold text-dark px-2 link-primary" href="#" role="button" data-bs-toggle="dropdown">
+            Oferta Académica
+          </a>
+          <ul class="dropdown-menu border-0 shadow-lg rounded-4 p-2 mt-2">
+            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="tecnico-superior.html">Técnico Superior</a></li>
+            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Educación Continua</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item"><a class="nav-link fw-semibold text-dark px-2 link-primary" href="#">Admisiones</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold text-dark px-2 link-primary" href="#">Becas</a></li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle fw-semibold text-dark px-2 link-primary" href="#" role="button" data-bs-toggle="dropdown">
+            Estudiantes
+          </a>
+          <ul class="dropdown-menu border-0 shadow-lg rounded-4 p-2 mt-2">
+            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Registro</a></li>
+            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Biblioteca</a></li>
+            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Residencia Académica</a></li>
+            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Vida Estudiantil</a></li>
+            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Servicios Médicos</a></li>
+            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Transportes</a></li>
+            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">ILS - ITLA Language School</a></li>
+            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Emprendetec</a></li>
+
+          </ul>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle fw-semibold text-dark px-2 link-primary" href="#" role="button" data-bs-toggle="dropdown">
+            Docentes
+          </a>
+          <ul class="dropdown-menu border-0 shadow-lg rounded-4 p-2 mt-2">
+            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="cafe digital.html">Café Digital</a></li>
+         <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Aula Virtual</a></li>
+            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Campus virtual</a></li>
+           <li><a class="dropdown-item rounded-3 py-2 link-primary" href="gestion.docencia.html">Gestión Docente</a></li>
+
+  
+          </ul>
+        </li>
+
+        <li class="nav-item"><a class="nav-link fw-semibold text-dark px-2 link-primary" href="#">ITLA Alumni</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold text-dark px-2 link-primary" href="transparencia.html">Transparencia</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold text-dark px-2 link-primary" href="contacto.html">Contactos</a></li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link active" href="historia.html">Historia</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="bg-primary text-white py-5">
+  <div class="container py-4">
+    <nav aria-label="breadcrumb" class="mb-3">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html" class="text-white-50 text-decoration-none">Inicio</a></li>
+        <li class="breadcrumb-item active text-white">Historia</li>
+      </ol>
+    </nav>
+    <h1 class="display-4 fw-bold">Historia del ITLA</h1>
+    <p class="lead col-lg-7 mt-3">
+      Más de 25 años formando el talento tecnológico de la República Dominicana. Conoce nuestra evolución desde el año 2000 hasta hoy.
+    </p>
+    <a href="#timeline" class="btn btn-light btn-lg mt-2 rounded-pill px-4 fw-semibold">
+      Ver línea de tiempo <i class="bi bi-arrow-down ms-1"></i>
+    </a>
+  </div>
+</div>
+
+<!-- VIDEO INSTITUCIONAL -->
+<div class="bg-white py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8 text-center">
+        <span class="badge bg-primary-subtle text-primary fw-semibold mb-3 px-3 py-2">Video institucional</span>
+        <h2 class="fw-bold text-dark mb-4">Institucional ITLA 2024</h2>
+        <div class="ratio ratio-16x9 rounded-4 overflow-hidden shadow-lg">
+          <iframe
+            src="https://www.youtube.com/embed/8YDcbtHZzJI"
+            title="Institucional ITLA 2024 - Instituto Tecnológico de Las Américas"
+            allowfullscreen
+            class="rounded-4">
+          </iframe>
+        </div>
+        <p class="text-secondary mt-4 fs-5 lh-lg">
+          <i class="bi bi-dash-lg text-primary me-2"></i>
+          Este video muestra la história del Instituto Tecnológico de Las Américas (ITLA), destacando los eventos más importantes y su evolución a lo largo de los años.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TIMELINE -->
+<div id="timeline" class="bg-light py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="badge bg-primary-subtle text-primary fw-semibold mb-2 px-3 py-2">Nuestra trayectoria</span>
+      <h2 class="fw-bold text-dark mt-2">Historia institucional</h2>
+    </div>
+
+    <!-- Etapa 1 -->
+    <div class="row g-0 mb-4">
+      <div class="col-md-3 d-flex flex-column align-items-center">
+        <span class="badge bg-primary rounded-pill px-3 py-2 fw-bold fs-6">2000 - 2001</span>
+        <div class="vr bg-primary opacity-25 flex-grow-1 mt-2 d-none d-md-block"></div>
+      </div>
+      <div class="col-md-9 ps-md-4 pb-4">
+        <div class="card hvr-float-shadow border-0 border-start border-primary border-4 shadow-sm rounded-4 h-100">
+          <div class="card-body p-4">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <div class="bg-primary bg-opacity-10 text-primary rounded-3 d-inline-flex p-3">
+                <i class="bi bi-building fs-4"></i>
+              </div>
+              <h5 class="fw-bold text-dark mb-0">Constitución e Inicio Formal</h5>
+            </div>
+            <p class="text-secondary mb-2">
+              El Instituto Tecnológico de las Américas (ITLA) quedó formalmente constituido como una institución pública mediante el <strong class="text-dark">Decreto No. 422-00</strong>, de fecha 15 de agosto del año 2000, emitido por el entonces presidente de la República, Dr. Leonel Fernández. La inauguración oficial se llevó a cabo el 13 de agosto de ese mismo año, fecha que se considera como el aniversario institucional.
+            </p>
+            <p class="text-secondary mb-0">
+              En marzo de 2001, bajo la presidencia de Hipólito Mejía, se concluyó la obra y se dio inicio a las operaciones del ITLA.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Etapa 2 -->
+    <div class="row g-0 mb-4">
+      <div class="col-md-3 d-flex flex-column align-items-center">
+        <span class="badge bg-success rounded-pill px-3 py-2 fw-bold fs-6">2000 - 2004</span>
+        <div class="vr bg-success opacity-25 flex-grow-1 mt-2 d-none d-md-block"></div>
+      </div>
+      <div class="col-md-9 ps-md-4 pb-4">
+        <div class="card hvr-float-shadow border-0 border-start border-success border-4 shadow-sm rounded-4 h-100">
+          <div class="card-body p-4">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <div class="bg-success bg-opacity-10 text-success rounded-3 d-inline-flex p-3">
+                <i class="bi bi-hammer fs-4"></i>
+              </div>
+              <h5 class="fw-bold text-dark mb-0">Construcción y Consolidación Inicial</h5>
+            </div>
+            <p class="text-secondary mb-0">
+              Durante el periodo 2000-2004, se completó la construcción y equipamiento de cuatro edificios que albergan las aulas y laboratorios destinados a las áreas de <strong class="text-dark">Redes de Información, Software, Multimedia y Mecatrónica</strong>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Etapa 3 -->
+    <div class="row g-0 mb-4">
+      <div class="col-md-3 d-flex flex-column align-items-center">
+        <span class="badge bg-warning text-dark rounded-pill px-3 py-2 fw-bold fs-6">2004</span>
+        <div class="vr bg-warning opacity-25 flex-grow-1 mt-2 d-none d-md-block"></div>
+      </div>
+      <div class="col-md-9 ps-md-4 pb-4">
+        <div class="card hvr-float-shadow border-0 border-start border-warning border-4 shadow-sm rounded-4 h-100">
+          <div class="card-body p-4">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <div class="bg-warning bg-opacity-10 text-warning rounded-3 d-inline-flex p-3">
+                <i class="bi bi-gear-wide-connected fs-4"></i>
+              </div>
+              <h5 class="fw-bold text-dark mb-0">Expansión Tecnológica y Certificaciones Internacionales</h5>
+            </div>
+            <p class="text-secondary mb-2">
+              En 2004, gracias a una donación del gobierno de Taiwán, se inauguró el <strong class="text-dark">centro de Mecatrónica más moderno del país</strong>, considerado la cuna de la manufactura moderna en la República Dominicana. Este logro consolidó al ITLA como el instituto de educación tecnológica más importante de la región.
+            </p>
+            <p class="text-secondary mb-0">
+              Asimismo, durante esta etapa se impulsaron los primeros programas de capacitación de ciclo corto, alineados con certificaciones internacionales reconocidas en la industria tecnológica.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Etapa 4 -->
+    <div class="row g-0 mb-4">
+      <div class="col-md-3 d-flex flex-column align-items-center">
+        <span class="badge bg-danger rounded-pill px-3 py-2 fw-bold fs-6">2006 en adelante</span>
+        <div class="vr bg-danger opacity-25 flex-grow-1 mt-2 d-none d-md-block"></div>
+      </div>
+      <div class="col-md-9 ps-md-4 pb-4">
+        <div class="card hvr-float-shadow border-0 border-start border-primary border-4 shadow-sm rounded-4 h-100">
+          <div class="card-body p-4">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <div class="bg-primary bg-opacity-10 text-danger rounded-3 d-inline-flex p-3">
+                <i class="bi bi-mortarboard-fill fs-4"></i>
+              </div>
+              <h5 class="fw-bold text-dark mb-0">Reconocimiento como Institución Técnica de Educación Superior</h5>
+            </div>
+            <p class="text-secondary mb-2">
+              El 18 de julio de 2006, mediante la resolución <strong class="text-dark">05-2006</strong> emitida por el Ministerio de Educación Superior, Ciencia y Tecnología (MESCyT), el ITLA se convirtió en una Institución Técnica de Educación Superior. Se iniciaron los primeros programas de tecnólogos en Desarrollo de Software, Redes de Información, Mecatrónica, Manufactura Automatizada y Multimedia.
+            </p>
+            <p class="text-secondary mb-0">
+              En los años siguientes, la oferta educativa experimentó un crecimiento acelerado, ampliando el catálogo de carreras técnicas superiores de cinco a quince, en respuesta a los avances tecnológicos y las demandas de la industria para la formación del talento humano.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Etapa 5 -->
+    <div class="row g-0 mb-4">
+      <div class="col-md-3 d-flex flex-column align-items-center">
+        <span class="badge bg-info text-dark rounded-pill px-3 py-2 fw-bold fs-6">Desde 2021</span>
+        <div class="vr bg-info opacity-25 flex-grow-1 mt-2 d-none d-md-block"></div>
+      </div>
+      <div class="col-md-9 ps-md-4 pb-4">
+        <div class="card hvr-float-shadow border-0 border-start border-info border-4 shadow-sm rounded-4 h-100">
+          <div class="card-body p-4">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <div class="bg-info bg-opacity-10 text-info rounded-3 d-inline-flex p-3">
+                <i class="bi bi-geo-alt-fill fs-4"></i>
+              </div>
+              <h5 class="fw-bold text-dark mb-0">Expansión Regional y Democratización de la Educación Técnica</h5>
+            </div>
+            <p class="text-secondary mb-2">
+              Desde el año 2021, bajo la gestión del presidente Luis Abinader, el ITLA ha enfocado sus esfuerzos en expandir su presencia a diversas regiones del país, con el propósito de acercar la educación técnica superior y continuada a todos los ciudadanos y contribuir a reducir la brecha digital en la República Dominicana.
+            </p>
+            <p class="text-secondary mb-0">
+              Actualmente, además de la sede central ubicada en La Caleta y la extensión en Santiago de los Caballeros, el ITLA cuenta con presencia en <strong class="text-dark">San Pedro de Macorís, Santo Domingo Este (Los Tres Ojos), Santo Domingo Norte (Villa Mella)</strong> y Bonao, provincia Monseñor Nouel, brindando más oportunidades de formación tecnológica a la juventud dominicana.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Etapa 6 -->
+    <div class="row g-0 mb-4">
+      <div class="col-md-3 d-flex flex-column align-items-center">
+        <span class="badge bg-dark rounded-pill px-3 py-2 fw-bold fs-6">Actualidad</span>
+      </div>
+      <div class="col-md-9 ps-md-4 pb-4">
+        <div class="card hvr-float-shadow border-0 border-start border-dark border-4 shadow-sm rounded-4 h-100">
+          <div class="card-body p-4">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <div class="bg-dark bg-opacity-10 text-dark rounded-3 d-inline-flex p-3">
+                <i class="bi bi-rocket-takeoff-fill fs-4"></i>
+              </div>
+              <h5 class="fw-bold text-dark mb-0">Innovación y Transformación Digital</h5>
+            </div>
+            <p class="text-secondary mb-2">
+              En la gestión actual, se ha creado el <strong class="text-dark">Innovation Solution Factory</strong>, un proyecto tecnológico e innovador dedicado a impulsar la transformación digital en instituciones gubernamentales y del sector privado, marcando un salto cualitativo y cuantitativo hacia la industria 4.0.
+            </p>
+            <p class="text-secondary mb-0">
+              El ITLA se guía por los pilares de la innovación y el desarrollo, consolidándose como la <strong class="text-dark">principal academia tecnológica del país</strong>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- CONTACTO DEPARTAMENTO -->
+<div class="bg-white py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-6">
+        <div class="card hvr-float-shadow border-0 bg-primary-subtle rounded-4 shadow-sm">
+          <div class="card-body p-4 text-center">
+            <div class="bg-primary bg-opacity-10 text-primary rounded-circle d-inline-flex p-3 mb-3">
+              <i class="bi bi-megaphone-fill fs-4"></i>
+            </div>
+            <h5 class="fw-bold text-dark mb-1">Departamento de Comunicaciones</h5>
+            <p class="text-secondary small mb-3">¿Tienes alguna consulta sobre nuestra historia o necesitas más información?</p>
+            <a href="mailto:comunicaciones@itla.edu.do" class="btn btn-primary hvr-grow-shadow rounded-pill px-4 fw-semibold">
+              <i class="bi bi-envelope-fill me-2"></i>comunicaciones@itla.edu.do
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CTA INSCRIPCIÓN -->
+<div class="bg-primary text-white py-5">
+  <div class="container text-center py-3">
+    <h2 class="fw-bold display-6 mb-3">¡Tu futuro profesional empieza aquí!</h2>
+    <p class="lead opacity-75 mb-4 col-lg-6 mx-auto">Únete a miles de estudiantes que ya están transformando su futuro con formación técnica de calidad.</p>
+    <a href="#" class="btn btn-light btn-lg rounded-pill px-5 fw-bold">
+      <i class="bi bi-pencil-square me-2"></i>Inscríbete
+    </a>
+  </div>
+</div>
+
+
+
+<footer>
+
+        <!-- Franja superior -->
+        <div class="bg-primary text-white py-4">
+            <div class="container">
+                <div class="row align-items-center g-3">
+                    <div class="col-lg-6">
+                        <a href="index.html">
+                            <img src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png" alt="ITLA" height="50">
+                        </a>
+                        <p class="mb-0 opacity-75 small mt-2">Instituto Tecnológico de Las Américas - Formando el talento del futuro</p>
+                    </div>
+                    <div class="col-lg-6 text-lg-end">
+                        <span class="text-white-50 small fw-semibold me-3 text-uppercase">Síguenos</span>
+                        <a href="#" class="btn btn-light btn-sm rounded-circle me-1"><i class="bi bi-facebook text-primary"></i></a>
+                        <a href="#" class="btn btn-light btn-sm rounded-circle me-1"><i class="bi bi-youtube text-danger"></i></a>
+                        <a href="#" class="btn btn-light btn-sm rounded-circle me-1"><i class="bi bi-twitter-x text-dark"></i></a>
+                        <a href="#" class="btn btn-light btn-sm rounded-circle"><i class="bi bi-instagram text-danger"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Franja media -->
+        <div class="bg-dark text-white py-5">
+            <div class="container">
+                <div class="row g-4">
+
+                    <div class="col-lg-4 col-md-6">
+                        <div class="d-flex align-items-center gap-2 mb-3">
+                            <span class="badge bg-primary rounded-2 p-2"><i class="bi bi-info-circle-fill fs-6"></i></span>
+                            <h6 class="fw-bold text-white mb-0 text-uppercase">Conócenos</h6>
+                        </div>
+                        <p class="text-white-50 small lh-lg">
+                            El Instituto Tecnológico de las Américas (ITLA) es una institución educativa de la República Dominicana que ofrece formación técnica y tecnológica en áreas como desarrollo de software, redes y mecatrónica, con un enfoque práctico y actualizado.
+                        </p>
+                    </div>
+
+                    <div class="col-lg-2 col-md-6">
+                        <div class="d-flex align-items-center gap-2 mb-3">
+                            <span class="badge bg-success rounded-2 p-2"><i class="bi bi-telephone-fill fs-6"></i></span>
+                            <h6 class="fw-bold text-white mb-0 text-uppercase">Contáctanos</h6>
+                        </div>
+                        <ul class="list-unstyled">
+                            <li class="mb-2">
+                                <a href="tel:8097384852" class="text-white-50 text-decoration-none small">
+                                    <i class="bi bi-telephone me-1"></i>(809)-738-4852
+                                </a>
+                            </li>
+                            <li class="mb-2">
+                                <a href="tel:8097932557" class="text-white-50 text-decoration-none small">
+                                    <i class="bi bi-telephone me-1"></i>(809)-793-2557
+                                </a>
+                            </li>
+                            <li>
+                                <a href="mailto:info@itla.edu.do" class="text-white-50 text-decoration-none small">
+                                    <i class="bi bi-envelope me-1"></i>info@itla.edu.do
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="d-flex align-items-center gap-2 mb-3">
+                            <span class="badge bg-warning text-dark rounded-2 p-2"><i class="bi bi-geo-alt-fill fs-6"></i></span>
+                            <h6 class="fw-bold text-white mb-0 text-uppercase">Búscanos</h6>
+                        </div>
+                        <p class="text-white-50 small lh-lg mb-3">
+                            <i class="bi bi-pin-map-fill me-1 text-warning"></i>
+                            Autopista Las Américas, Km. 27, PCSD, La Caleta, Boca Chica 11606, R.D.
+                        </p>
+                        <a href="https://maps.app.goo.gl/hzfwX3iEEz2r7weJA" class="btn btn-outline-warning btn-sm rounded-pill px-3">
+                            <i class="bi bi-map me-1"></i> Ver en mapa
+                        </a>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="d-flex align-items-center gap-2 mb-3">
+                            <span class="badge bg-danger rounded-2 p-2"><i class="bi bi-newspaper fs-6"></i></span>
+                            <h6 class="fw-bold text-white mb-0 text-uppercase">Infórmate</h6>
+                        </div>
+                        <ul class="list-unstyled">
+                            <li class="mb-2">
+                                <a href="#" class="text-white-50 text-decoration-none small d-flex align-items-center gap-2">
+                                    <i class="bi bi-chevron-right text-danger"></i> Términos de Uso
+                                </a>
+                            </li>
+                            <li class="mb-2">
+                                <a href="#" class="text-white-50 text-decoration-none small d-flex align-items-center gap-2">
+                                    <i class="bi bi-chevron-right text-danger"></i> Política de Privacidad
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white-50 text-decoration-none small d-flex align-items-center gap-2">
+                                    <i class="bi bi-chevron-right text-danger"></i> Preguntas Frecuentes
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Franja inferior -->
+        <div class="bg-black text-white py-3">
+            <div class="container">
+                <p class="mb-0 text-white-50 small">
+                    © 2026 <span class="text-white fw-semibold">ITLA</span> - Todos los Derechos Reservados.
+                </p>
+            </div>
+        </div>
+
+    <!-- CERTIFICACIONES -->
+    <section class="bg-white py-5 border-top border-2 border-primary">
+        <div class="container">
+
+            <div class="text-center mb-4">
+                <span class="badge bg-primary-subtle text-primary fw-semibold px-3 py-2 mb-2">Reconocimientos</span>
+                <h4 class="fw-bold text-dark mt-1">Certificaciones obtenidas</h4>
+                <p class="text-secondary small">Avales que respaldan nuestra excelencia institucional y digital</p>
+            </div>
+
+            <div class="row g-3 justify-content-center align-items-center">
+
+                <div class="col-6 col-md-2 text-center">
+                    <a href="https://nortic.ogtic.gob.do/instituciones/ITLA" target="_blank">
+                        <iframe src="https://be.nortic.ogtic.gob.do/StampProcesses/Stamp/180"
+                                title="Sello NORTIC A2" width="100" height="100"
+                                class="border-0 bg-white rounded"></iframe>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-2 text-center">
+                    <a href="https://nortic.ogtic.gob.do/instituciones/ITLA" target="_blank">
+                        <iframe src="https://be.nortic.ogtic.gob.do/StampProcesses/Stamp/179"
+                                title="Sello NORTIC A3" width="100" height="100"
+                                class="border-0 bg-white rounded"></iframe>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-2 text-center">
+                    <a href="https://nortic.ogtic.gob.do/instituciones/ITLA" target="_blank">
+                        <iframe src="https://be.nortic.ogtic.gob.do/StampProcesses/Stamp/182"
+                                title="Sello NORTIC A4" width="100" height="100"
+                                class="border-0 bg-white rounded"></iframe>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-2 text-center">
+                    <a href="https://nortic.ogtic.gob.do/instituciones/ITLA" target="_blank">
+                        <iframe src="https://be.nortic.ogtic.gob.do/StampProcesses/Stamp/181"
+                                title="Sello NORTIC E1" width="100" height="100"
+                                class="border-0 bg-white rounded"></iframe>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-2 text-center">
+                    <a href="https://nortic.ogtic.gob.do/instituciones/ITLA" target="_blank">
+                        <iframe src="https://be.nortic.ogtic.gob.do/StampProcesses/Stamp/645"
+                                title="Sello NORTIC A5" width="100" height="100"
+                                class="border-0 bg-white rounded"></iframe>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-2">
+                    <img src="imagenes/LOGO-ISO-INDOCAL.webp" class="img-fluid opacity-100" alt="ISO INDOCAL">
+                </div>
+
+            </div>
+        </div>
+    </section>
+  </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+

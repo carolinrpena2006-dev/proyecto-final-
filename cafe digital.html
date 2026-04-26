@@ -1,0 +1,744 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Digital ITLA - ITLA</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/hover.css/2.3.1/css/hover-min.css">
+</head>
+<body class="bg-white text-dark">
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary border-bottom border-2 sticky-top shadow-sm py-2">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png" alt="ITLA" height="50">
+            </a>
+
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                </ul>
+
+                <div class="ms-lg-3 d-flex align-items-center position-relative col-12 col-lg-4 w-100">
+                    <div class="input-group">
+                        <input type="text" class="form-control form-control-sm rounded-pill border-light-subtle bg-white ps-4"
+                            placeholder="¿Qué quieres buscar?" aria-label="Buscar">
+
+                        <button
+                            class="btn btn-light border-light-subtle rounded-pill position-absolute end-0 h-100 px-3 z-3"
+                            type="button">
+                            <i class="bi bi-search text-primary"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- botones -->
+    <nav class="navbar navbar-expand-xl navbar-light bg-white shadow-sm border-bottom sticky-top py-3">
+        <div class="container-fluid px-lg-5">
+
+            <button class="navbar-toggler border-0 mx-auto" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navItla">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-center" id="navItla">
+
+                <ul class="navbar-nav align-items-center gap-1">
+                    <li class="nav-item">
+                        <a class="nav-link fw-bold text-danger px-3 link-primary" href="index.html">Inicio</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-semibold text-dark px-2 link-primary" href="#"
+                            role="button" data-bs-toggle="dropdown">
+                            Sobre ITLA
+                        </a>
+                        <ul class="dropdown-menu border-0 shadow-lg rounded-4 p-2 mt-2">
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="quienes-somos.html">Quiénes
+                                    somos</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="historia.html">Historia</a>
+                            </li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Organigrama</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="rectoria.html">Rectoría</a>
+                            </li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Vicerrectoría</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Marco Legal</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Normativas académicas</a>
+                            </li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary"
+                                    href="calidad-de-gestion.html">Calidad de la gestion</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-semibold text-dark px-2 link-primary" href="#"
+                            role="button" data-bs-toggle="dropdown">
+                            Oferta Académica
+                        </a>
+                        <ul class="dropdown-menu border-0 shadow-lg rounded-4 p-2 mt-2">
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary"
+                                    href="tecnico-superior.html">Técnico Superior</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Educación Continua</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link fw-semibold text-dark px-2 link-primary"
+                            href="#">Admisiones</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold text-dark px-2 link-primary" href="#">Becas</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-semibold text-dark px-2 link-primary" href="#"
+                            role="button" data-bs-toggle="dropdown">
+                            Estudiantes
+                        </a>
+                        <ul class="dropdown-menu border-0 shadow-lg rounded-4 p-2 mt-2">
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Registro</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Biblioteca</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Residencia Académica</a>
+                            </li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Vida Estudiantil</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Servicios Médicos</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Transportes</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">ILS - ITLA Language
+                                    School</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Emprendetec</a></li>
+
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-semibold text-dark px-2 link-primary" href="#"
+                            role="button" data-bs-toggle="dropdown">
+                            Docentes
+                        </a>
+                        <ul class="dropdown-menu border-0 shadow-lg rounded-4 p-2 mt-2">
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="cafe digital.html">Café
+                                    Digital</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Aula Virtual</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Campus virtual</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary"
+                                    href="gestion.docencia.html">Gestión Docente</a></li>
+
+
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link fw-semibold text-dark px-2 link-primary" href="#">ITLA
+                            Alumni</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold text-dark px-2 link-primary"
+                            href="transparencia.html">Transparencia</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold text-dark px-2 link-primary"
+                            href="contacto.html">Contactos</a></li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    
+     NAVBAR
+     Clases usadas:
+ 
+
+    <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto gap-2 align-items-center">
+            <li class="nav-item">
+                <a class="nav-link text-primary fw-normal px-3 rounded-pill border border-primary"
+                    href="index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-primary fw-normal px-3 rounded-pill" href="quienes-somos.html">Quiénes somos</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-primary fw-normal px-3 rounded-pill" href="#">Oferta Académica</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-danger fw-semibold px-3 rounded-pill border border-danger active" href="#">Café
+                    Digital ITLA</a>
+            </li>
+        </ul>
+    </div>
+
+    
+     HERO / ENCABEZADO DE PÁGINA
+    
+   
+    <header class="bg-dark text-white py-5">
+        <div class="container py-3">
+            <!-- Breadcrumb con badges Bootstrap -->
+            <div class="mb-3 d-flex align-items-center gap-2">
+                <a href="index.html"
+                    class="badge bg-white text-primary text-decoration-none fw-normal rounded-pill px-3 py-2">
+                    <i class="bi bi-house-fill me-1"></i> Inicio
+                </a>
+                <i class="bi bi-chevron-right text-white opacity-50"></i>
+                <span class="badge bg-primary text-white rounded-pill px-3 py-2">Café Digital ITLA</span>
+            </div>
+
+            <div class="row align-items-center g-4">
+                <div class="col-lg-8">
+                    <h1 class="display-5 fw-semibold mb-3">
+                        </i>Café Digital ITLA
+                    </h1>
+                    <p class="lead fw-light opacity-90 mb-4">
+                        Una iniciativa de mejora institucional liderada por el Rector del ITLA para escuchar la voz de
+                        toda la comunidad.
+                    </p>
+                    <div class="d-flex flex-wrap gap-2">
+                        <span class="badge bg-white text-primary rounded-pill px-3 py-2 fw-normal">
+                            <i class="bi bi-calendar3 me-1"></i> Oct 2024 - Jun 2025
+                        </span>
+                        <span class="badge bg-danger rounded-pill px-3 py-2 fw-normal">
+                            <i class="bi bi-people-fill me-1"></i> 15 Encuentros realizados
+                        </span>
+                        <span class="badge bg-white text-primary rounded-pill px-3 py-2 fw-normal">
+                            <i class="bi bi-check-circle-fill me-1"></i> Fase 2 en curso
+                        </span>
+                    </div>
+                </div>
+                <div class="col-lg-4 text-center">
+                    <!-- Logo Café Digital desde el PDF -->
+                    <div class="bg-white rounded-4 p-4 d-inline-block shadow">
+                        <img src="https://itla.edu.do/wp-content/uploads/2024/11/cafe-digital-logo.png"
+                            alt="Café Digital ITLA" class="img-fluid w-50"
+                            onerror="this.classList.add('d-none'); this.nextElementSibling.classList.remove('d-none'); this.nextElementSibling.classList.add('d-block');">
+                        <div class="d-none">
+                            <i class="bi bi-cup-hot-fill text-primary display-1"></i>
+                            <p class="text-primary fw-semibold mb-0 mt-2">Café Digital ITLA</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- LAYOUT PRINCIPAL: c-->
+    <div class="container py-5">
+        <div class="row g-5 align-items-start">
+
+            <!-- COLUMNA IZQUIERDA -->
+            <div class="col-lg-8">
+
+                <p class="text-primary fw-semibold mb-4">Café digital ITLA</p>
+
+                <!-- BLOQUE 1 -->
+                <h2 class="fw-semibold text-primary mb-3">
+                    UN CAFÉ CON EL RECTOR: INICIATIVA DE MEJORA INSTITUCIONAL EN EL ITLA
+                </h2>
+                <p class="text-secondary mb-4">
+                    <strong class="text-dark">Fecha de ejecución:</strong> Octubre 2024 - Junio 2025
+                </p>
+                <p class="fw-light lh-lg mb-3">
+                    Durante los meses de octubre de 2024 a junio de 2025, el rector del Instituto Tecnológico de las
+                    Américas (ITLA) lideró la iniciativa "Un Café con el Rector". El objetivo principal fue conocer
+                    las percepciones de la comunidad estudiantil sobre diversos aspectos de la institución, tales
+                    como:
+                </p>
+                <ul class="list-group list-group-flush border rounded-3 overflow-hidden mb-4">
+                    <li class="list-group-item d-flex align-items-center gap-3 py-3">
+                        <i class="bi bi-mortarboard-fill text-primary fs-5"></i>
+                        <span class="fw-light">Calidad académica</span>
+                    </li>
+                    <li class="list-group-item d-flex align-items-center gap-3 py-3">
+                        <i class="bi bi-gear-fill text-primary fs-5"></i>
+                        <span class="fw-light">Servicios disponibles</span>
+                    </li>
+                    <li class="list-group-item d-flex align-items-center gap-3 py-3">
+                        <i class="bi bi-building text-primary fs-5"></i>
+                        <span class="fw-light">Infraestructura</span>
+                    </li>
+                    <li class="list-group-item d-flex align-items-center gap-3 py-3">
+                        <i class="bi bi-cpu-fill text-primary fs-5"></i>
+                        <span class="fw-light">Recursos tecnológicos</span>
+                    </li>
+                </ul>
+                <p class="fw-light lh-lg mb-5">
+                    Este diálogo directo con los estudiantes permitió identificar oportunidades de mejora y
+                    fortalecer la calidad institucional.
+                </p>
+
+                <!-- BLOQUE 2: Resultados -->
+                <h3 class="fw-semibold text-primary border-bottom pb-2 mb-3">Resultados de la iniciativa</h3>
+                <p class="fw-light lh-lg mb-5">
+                    Se realizaron 15 encuentros con estudiantes de las diferentes carreras ofrecidas por el ITLA.
+                    Estas sesiones fueron clave para reconocer las fortalezas y debilidades del instituto. Gracias a
+                    los aportes recibidos, se han implementado acciones para mejorar la excelencia académica y la
+                    calidad de los servicios institucionales.
+                </p>
+
+                <!-- BLOQUE 3: Continuidad - banner gris -->
+                <div class="bg-secondary bg-opacity-10 rounded-3 p-4 mb-5">
+                    <h3 class="fw-semibold text-primary mb-3">Continuidad y ampliación: Café Digital ITLA</h3>
+                    <p class="fw-light lh-lg mb-3">
+                        Debido al éxito de la primera etapa, se ha decidido continuar la iniciativa con una nueva
+                        fase que busca ampliar su alcance. El Café Digital ITLA permitirá incluir a todos los
+                        miembros de la comunidad ITLA: estudiantes, docentes, personal administrativo y
+                        colaboradores. Esta etapa tiene como propósito:
+                    </p>
+                    <ul class="list-group list-group-flush border rounded-3 overflow-hidden">
+                        <li class="list-group-item bg-transparent d-flex align-items-start gap-3 py-3">
+                            <i class="bi bi-check-circle-fill text-primary mt-1 flex-shrink-0"></i>
+                            <span class="fw-light">Recoger ideas, proyectos e iniciativas para continuar el proceso
+                                de transformación institucional.</span>
+                        </li>
+                        <li class="list-group-item bg-transparent d-flex align-items-start gap-3 py-3">
+                            <i class="bi bi-check-circle-fill text-primary mt-1 flex-shrink-0"></i>
+                            <span class="fw-light">Fortalecer la calidad institucional y el impacto positivo de la
+                                comunidad ITLA.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- BLOQUE 4: Plataforma Virtual - banner gris -->
+                <div class="bg-secondary bg-opacity-10 rounded-3 p-4 mb-5">
+                    <h3 class="fw-semibold text-primary mb-3">Plataforma Virtual para la Comunidad ITLA</h3>
+                    <p class="fw-light lh-lg mb-3">
+                        Para facilitar la participación y la presentación de propuestas, se habilitará una
+                        plataforma virtual a la que toda la comunidad podrá acceder. Los usuarios podrán proponer
+                        proyectos e iniciativas orientadas a la mejora de la institución. Algunas de las áreas clave
+                        para las propuestas incluyen:
+                    </p>
+                    <ul class="list-group list-group-flush border rounded-3 overflow-hidden">
+                        <li class="list-group-item bg-transparent d-flex align-items-center gap-3 py-3">
+                            <i class="bi bi-mortarboard text-primary fs-5"></i>
+                            <span class="fw-light">Aspectos académicos</span>
+                        </li>
+                        <li class="list-group-item bg-transparent d-flex align-items-center gap-3 py-3">
+                            <i class="bi bi-people text-primary fs-5"></i>
+                            <span class="fw-light">Servicios estudiantiles</span>
+                        </li>
+                        <li class="list-group-item bg-transparent d-flex align-items-center gap-3 py-3">
+                            <i class="bi bi-door-open text-primary fs-5"></i>
+                            <span class="fw-light">Salones de docencia</span>
+                        </li>
+                        <li class="list-group-item bg-transparent d-flex align-items-center gap-3 py-3">
+                            <i class="bi bi-cpu text-primary fs-5"></i>
+                            <span class="fw-light">Tecnología</span>
+                        </li>
+                        <li class="list-group-item bg-transparent d-flex align-items-center gap-3 py-3">
+                            <i class="bi bi-building text-primary fs-5"></i>
+                            <span class="fw-light">Infraestructura</span>
+                        </li>
+                        <li class="list-group-item bg-transparent d-flex align-items-center gap-3 py-3">
+                            <i class="bi bi-tree text-primary fs-5"></i>
+                            <span class="fw-light">Espacios en el campus</span>
+                        </li>
+                        <li class="list-group-item bg-transparent d-flex align-items-center gap-3 py-3">
+                            <i class="bi bi-three-dots text-secondary fs-5"></i>
+                            <span class="fw-light">Otros aspectos relacionados</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- BLOQUE 5: Categorías -->
+                <h3 class="fw-semibold text-primary border-bottom pb-2 mb-3">Categorías de Propuestas</h3>
+                <p class="fw-light lh-lg mb-5">
+                    La plataforma estará organizada en diferentes categorías para que las propuestas sean fácilmente
+                    clasificadas y analizadas. Esto permitirá priorizar las áreas de mayor necesidad y facilitar la
+                    implementación de proyectos.
+                </p>
+
+                <!-- BLOQUE 6: Sugerencias -->
+                <h3 class="fw-semibold text-primary border-bottom pb-2 mb-3">Espacio de Sugerencias</h3>
+                <p class="fw-light lh-lg mb-5">
+                    Además de las propuestas de proyectos, se habilitará un espacio especial para que los
+                    colaboradores del ITLA puedan compartir observaciones y sugerencias constructivas sobre la
+                    gestión. Esta sección busca mejorar continuamente los procesos internos y la atención a la
+                    comunidad.
+                </p>
+
+                <!-- BLOQUE 7: Instrucciones -->
+                <h3 class="fw-semibold text-primary border-bottom pb-2 mb-3">Instrucciones para acceder a la
+                    plataforma</h3>
+                <ul class="list-group list-group-flush border rounded-3 overflow-hidden mb-5">
+                    <li class="list-group-item d-flex align-items-start gap-3 py-3">
+                        <span class="badge bg-primary rounded-pill mt-1 flex-shrink-0">1</span>
+                        <div><strong>Ingresa a la plataforma:</strong> <span class="fw-light">Disponible
+                                próximamente</span></div>
+                    </li>
+                    <li class="list-group-item d-flex align-items-start gap-3 py-3">
+                        <span class="badge bg-primary rounded-pill mt-1 flex-shrink-0">2</span>
+                        <div><strong>Crea tu cuenta:</strong> <span class="fw-light">Si aún no tienes una cuenta,
+                                regístrate con tu correo institucional.</span></div>
+                    </li>
+                    <li class="list-group-item d-flex align-items-start gap-3 py-3">
+                        <span class="badge bg-primary rounded-pill mt-1 flex-shrink-0">3</span>
+                        <div><strong>Selecciona una categoría:</strong> <span class="fw-light">Elige el área en la
+                                que deseas hacer tu propuesta o sugerencia.</span></div>
+                    </li>
+                    <li class="list-group-item d-flex align-items-start gap-3 py-3">
+                        <span class="badge bg-primary rounded-pill mt-1 flex-shrink-0">4</span>
+                        <div><strong>Envía tu propuesta:</strong> <span class="fw-light">Llena el formulario con los
+                                detalles de tu propuesta o sugerencia.</span></div>
+                    </li>
+                    <li class="list-group-item d-flex align-items-start gap-3 py-3">
+                        <span class="badge bg-success rounded-pill mt-1 flex-shrink-0">5</span>
+                        <div><strong>Recibe retroalimentación:</strong> <span class="fw-light">Las propuestas serán
+                                analizadas y se brindará retroalimentación sobre su viabilidad.</span></div>
+                    </li>
+                </ul>
+
+                <!-- BLOQUE 8: Beneficios -->
+                <h3 class="fw-semibold text-primary border-bottom pb-2 mb-3">Beneficios de Participar</h3>
+                <ul class="list-group list-group-flush border rounded-3 overflow-hidden mb-5">
+                    <li class="list-group-item d-flex align-items-center gap-3 py-3">
+                        <i class="bi bi-graph-up-arrow text-primary fs-5"></i>
+                        <span class="fw-light">Contribuir a la mejora continua del ITLA.</span>
+                    </li>
+                    <li class="list-group-item d-flex align-items-center gap-3 py-3">
+                        <i class="bi bi-arrow-up-circle text-primary fs-5"></i>
+                        <span class="fw-light">Ser parte del proceso de transformación y crecimiento
+                            institucional.</span>
+                    </li>
+                    <li class="list-group-item d-flex align-items-center gap-3 py-3">
+                        <i class="bi bi-megaphone text-primary fs-5"></i>
+                        <span class="fw-light">Asegurarte de que tu voz sea escuchada en la toma de decisiones
+                            importantes.</span>
+                    </li>
+                </ul>
+
+                <!-- BLOQUE 9: Formulario de propuesta principal -->
+                <div class="card hvr-float-shadow border-0 shadow rounded-4 overflow-hidden mb-5">
+                    <div class="card-header bg-primary text-white p-4">
+                        <h4 class="mb-0 fw-semibold">Café Digital ITLA</h4>
+                        <p class="mb-0 opacity-75 fw-light small">Plataforma de propuestas e iniciativas
+                            institucionales</p>
+                    </div>
+                    <div class="card-body p-4">
+                        <div class="row g-3 mb-4">
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold small text-secondary text-uppercase">Correo
+                                    institucional</label>
+                                <input type="email" class="form-control rounded-3" placeholder="ejemplo@itla.edu.do">
+                            </div>
+                            <div class="col-md-6">
+                                <label
+                                    class="form-label fw-semibold small text-secondary text-uppercase">Recinto</label>
+                                <select class="form-select rounded-3">
+                                    <option selected disabled>Seleccione un recinto</option>
+                                    <option>La Caleta (Sede Central)</option>
+                                    <option>Santiago</option>
+                                    <option>San Pedro de Macorís</option>
+                                    <option>La Vega</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold small text-secondary text-uppercase">Nombre /
+                                título de la idea</label>
+                            <input type="text" class="form-control rounded-3" placeholder="Máx. 100 caracteres"
+                                maxlength="100">
+                            <div class="form-text">Máx. 100 caracteres</div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold small text-secondary text-uppercase">Problemática
+                                identificada</label>
+                            <textarea class="form-control rounded-3" rows="3" placeholder="Describa la problemática"
+                                maxlength="300"></textarea>
+                            <div class="form-text">Máx. 300 caracteres.</div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold small text-secondary text-uppercase">Propuesta
+                                presentada</label>
+                            <textarea class="form-control rounded-3" rows="4"
+                                placeholder="Explique claramente la idea propuesta, cómo funciona, qué problema resuelve y a quién beneficia."></textarea>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold small text-secondary text-uppercase">¿Cuál es el
+                                tiempo estimado para su implementación?</label>
+                            <input type="text" class="form-control rounded-3" placeholder="Ejemplo: 6 meses, 1 año">
+                        </div>
+                        <div class="row g-3 mb-3">
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold small text-secondary text-uppercase">¿Requiere
+                                    recursos económicos?</label>
+                                <div class="d-flex gap-4 mt-1">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="recursos" id="recSi">
+                                        <label class="form-check-label fw-semibold" for="recSi">Sí</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="recursos" id="recNo">
+                                        <label class="form-check-label fw-semibold" for="recNo">No</label>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold small text-secondary text-uppercase">¿Requiere
+                                    de un equipo de apoyo para su aplicación?</label>
+                                <div class="d-flex gap-4 mt-1">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="equipo" id="eqSi">
+                                        <label class="form-check-label fw-semibold" for="eqSi">Sí</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="equipo" id="eqNo">
+                                        <label class="form-check-label fw-semibold" for="eqNo">No</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold small text-secondary text-uppercase">¿Conoce
+                                iniciativas similares que hayan tenido éxito?</label>
+                            <textarea class="form-control rounded-3" rows="3"
+                                placeholder="Descríbalas brevemente..."></textarea>
+                        </div>
+                        <div class="mb-4">
+                            <label class="form-label fw-semibold small text-secondary text-uppercase">Adjuntar
+                                documento o fotografía (opcional)</label>
+                            <input type="file" class="form-control rounded-3">
+                        </div>
+                        <div class="d-grid">
+                            <button type="button" class="btn btn-primary hvr-grow-shadow btn-lg rounded-3 fw-normal py-3">
+                                <i class="bi bi-send-fill me-2"></i> ENVIAR PROPUESTA
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+    
+
+
+            <!-- â
+             COLUMNA DERECHA - aside que SIGUE el scroll
+ 
+             EXPLICACIÓN TÉCNICA:
+             - col-lg-4 es el contenedor padre del aside
+             - Su altura la define Bootstrap automáticamente
+               según su propio contenido (el formulario)
+             - position-sticky con top:1rem le dice al
+               navegador: "quédate a 16px del borde superior
+               de la ventana mientras scrolleas"
+             - El aside SE MUEVE hacia abajo naturalmente
+               hasta que su borde inferior toca el borde
+               inferior del col-lg-4 (su padre), y ahí para
+             - Así acompaña el scroll del contenido izquierdo
+               sin frisarse antes de tiempo
+-->
+            <div class="col-lg-4">
+                <div class="sticky-top pt-4">
+                    <div class="card hvr-float-shadow border rounded-3 shadow-sm">
+                        <div class="card-body p-4">
+                            <h5 class="fw-semibold text-primary mb-4">Solicita más información</h5>
+                            <div class="mb-3">
+                                <label class="form-label text-primary fw-semibold small">Nombre *</label>
+                                <input type="text" class="form-control rounded-3">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label text-primary fw-semibold small">Correo electrónico
+                                    *</label>
+                                <input type="email" class="form-control rounded-3">
+                            </div>
+                            <div class="mb-4">
+                                <label class="form-label text-primary fw-semibold small">Comentarios</label>
+                                <textarea class="form-control rounded-3" rows="4"
+                                    placeholder="Escribe tu consulta o comentario..."></textarea>
+                            </div>
+                            <div class="d-grid">
+                                <button type="button" class="btn btn-primary hvr-grow-shadow rounded-3 fw-semibold py-2">
+                                    Enviar Solicitud
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+<footer>
+
+        <!-- Franja superior -->
+        <div class="bg-primary text-white py-4">
+            <div class="container">
+                <div class="row align-items-center g-3">
+                    <div class="col-lg-6">
+                        <a href="index.html">
+                            <img src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png" alt="ITLA" height="50">
+                        </a>
+                        <p class="mb-0 opacity-75 small mt-2">Instituto Tecnológico de Las Américas - Formando el talento del futuro</p>
+                    </div>
+                    <div class="col-lg-6 text-lg-end">
+                        <span class="text-white-50 small fw-semibold me-3 text-uppercase">Síguenos</span>
+                        <a href="#" class="btn btn-light btn-sm rounded-circle me-1"><i class="bi bi-facebook text-primary"></i></a>
+                        <a href="#" class="btn btn-light btn-sm rounded-circle me-1"><i class="bi bi-youtube text-danger"></i></a>
+                        <a href="#" class="btn btn-light btn-sm rounded-circle me-1"><i class="bi bi-twitter-x text-dark"></i></a>
+                        <a href="#" class="btn btn-light btn-sm rounded-circle"><i class="bi bi-instagram text-danger"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Franja media -->
+        <div class="bg-dark text-white py-5">
+            <div class="container">
+                <div class="row g-4">
+
+                    <div class="col-lg-4 col-md-6">
+                        <div class="d-flex align-items-center gap-2 mb-3">
+                            <span class="badge bg-primary rounded-2 p-2"><i class="bi bi-info-circle-fill fs-6"></i></span>
+                            <h6 class="fw-bold text-white mb-0 text-uppercase">Conócenos</h6>
+                        </div>
+                        <p class="text-white-50 small lh-lg">
+                            El Instituto Tecnológico de las Américas (ITLA) es una institución educativa de la República Dominicana que ofrece formación técnica y tecnológica en áreas como desarrollo de software, redes y mecatrónica, con un enfoque práctico y actualizado.
+                        </p>
+                    </div>
+
+                    <div class="col-lg-2 col-md-6">
+                        <div class="d-flex align-items-center gap-2 mb-3">
+                            <span class="badge bg-success rounded-2 p-2"><i class="bi bi-telephone-fill fs-6"></i></span>
+                            <h6 class="fw-bold text-white mb-0 text-uppercase">Contáctanos</h6>
+                        </div>
+                        <ul class="list-unstyled">
+                            <li class="mb-2">
+                                <a href="tel:8097384852" class="text-white-50 text-decoration-none small">
+                                    <i class="bi bi-telephone me-1"></i>(809)-738-4852
+                                </a>
+                            </li>
+                            <li class="mb-2">
+                                <a href="tel:8097932557" class="text-white-50 text-decoration-none small">
+                                    <i class="bi bi-telephone me-1"></i>(809)-793-2557
+                                </a>
+                            </li>
+                            <li>
+                                <a href="mailto:info@itla.edu.do" class="text-white-50 text-decoration-none small">
+                                    <i class="bi bi-envelope me-1"></i>info@itla.edu.do
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="d-flex align-items-center gap-2 mb-3">
+                            <span class="badge bg-warning text-dark rounded-2 p-2"><i class="bi bi-geo-alt-fill fs-6"></i></span>
+                            <h6 class="fw-bold text-white mb-0 text-uppercase">Búscanos</h6>
+                        </div>
+                        <p class="text-white-50 small lh-lg mb-3">
+                            <i class="bi bi-pin-map-fill me-1 text-warning"></i>
+                            Autopista Las Américas, Km. 27, PCSD, La Caleta, Boca Chica 11606, R.D.
+                        </p>
+                        <a href="https://maps.app.goo.gl/hzfwX3iEEz2r7weJA" class="btn btn-outline-warning btn-sm rounded-pill px-3">
+                            <i class="bi bi-map me-1"></i> Ver en mapa
+                        </a>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="d-flex align-items-center gap-2 mb-3">
+                            <span class="badge bg-danger rounded-2 p-2"><i class="bi bi-newspaper fs-6"></i></span>
+                            <h6 class="fw-bold text-white mb-0 text-uppercase">Infórmate</h6>
+                        </div>
+                        <ul class="list-unstyled">
+                            <li class="mb-2">
+                                <a href="#" class="text-white-50 text-decoration-none small d-flex align-items-center gap-2">
+                                    <i class="bi bi-chevron-right text-danger"></i> Términos de Uso
+                                </a>
+                            </li>
+                            <li class="mb-2">
+                                <a href="#" class="text-white-50 text-decoration-none small d-flex align-items-center gap-2">
+                                    <i class="bi bi-chevron-right text-danger"></i> Política de Privacidad
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white-50 text-decoration-none small d-flex align-items-center gap-2">
+                                    <i class="bi bi-chevron-right text-danger"></i> Preguntas Frecuentes
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Franja inferior -->
+        <div class="bg-black text-white py-3">
+            <div class="container">
+                <p class="mb-0 text-white-50 small">
+                    © 2026 <span class="text-white fw-semibold">ITLA</span> - Todos los Derechos Reservados.
+                </p>
+            </div>
+        </div>
+
+    <!-- CERTIFICACIONES -->
+    <section class="bg-white py-5 border-top border-2 border-primary">
+        <div class="container">
+
+            <div class="text-center mb-4">
+                <span class="badge bg-primary-subtle text-primary fw-semibold px-3 py-2 mb-2">Reconocimientos</span>
+                <h4 class="fw-bold text-dark mt-1">Certificaciones obtenidas</h4>
+                <p class="text-secondary small">Avales que respaldan nuestra excelencia institucional y digital</p>
+            </div>
+
+            <div class="row g-3 justify-content-center align-items-center">
+
+                <div class="col-6 col-md-2 text-center">
+                    <a href="https://nortic.ogtic.gob.do/instituciones/ITLA" target="_blank">
+                        <iframe src="https://be.nortic.ogtic.gob.do/StampProcesses/Stamp/180"
+                                title="Sello NORTIC A2" width="100" height="100"
+                                class="border-0 bg-white rounded"></iframe>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-2 text-center">
+                    <a href="https://nortic.ogtic.gob.do/instituciones/ITLA" target="_blank">
+                        <iframe src="https://be.nortic.ogtic.gob.do/StampProcesses/Stamp/179"
+                                title="Sello NORTIC A3" width="100" height="100"
+                                class="border-0 bg-white rounded"></iframe>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-2 text-center">
+                    <a href="https://nortic.ogtic.gob.do/instituciones/ITLA" target="_blank">
+                        <iframe src="https://be.nortic.ogtic.gob.do/StampProcesses/Stamp/182"
+                                title="Sello NORTIC A4" width="100" height="100"
+                                class="border-0 bg-white rounded"></iframe>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-2 text-center">
+                    <a href="https://nortic.ogtic.gob.do/instituciones/ITLA" target="_blank">
+                        <iframe src="https://be.nortic.ogtic.gob.do/StampProcesses/Stamp/181"
+                                title="Sello NORTIC E1" width="100" height="100"
+                                class="border-0 bg-white rounded"></iframe>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-2 text-center">
+                    <a href="https://nortic.ogtic.gob.do/instituciones/ITLA" target="_blank">
+                        <iframe src="https://be.nortic.ogtic.gob.do/StampProcesses/Stamp/645"
+                                title="Sello NORTIC A5" width="100" height="100"
+                                class="border-0 bg-white rounded"></iframe>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-2">
+                    <img src="imagenes/LOGO-ISO-INDOCAL.webp" class="img-fluid opacity-100" alt="ISO INDOCAL">
+                </div>
+
+            </div>
+        </div>
+    </section>
+  </footer>
+
+
+  
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
+
+

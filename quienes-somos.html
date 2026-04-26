@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITLA | Instituto Tecnológico de Las Américas</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/hover.css/2.3.1/css/hover-min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@200;300;400;600&display=swap" rel="stylesheet">
+</head>
+<body class="bg-white text-dark">
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary border-bottom border-2 sticky-top shadow-sm py-2">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png" alt="ITLA" height="50">
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto"></ul>
+                <div class="ms-lg-3 d-flex align-items-center position-relative col-12 col-lg-4 w-100">
+                    <div class="input-group">
+                        <input type="text"
+                               class="form-control form-control-sm rounded-pill border-light-subtle bg-white ps-4"
+                               placeholder="¿Qué quieres buscar?"
+                               aria-label="Buscar">
+                        <button class="btn btn-light border-light-subtle rounded-pill position-absolute end-0 h-100 px-3 z-3" type="button">
+                            <i class="bi bi-search text-primary"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- BOTONES NAV -->
+    <nav class="navbar navbar-expand-xl navbar-light bg-white shadow-sm border-bottom sticky-top py-3">
+        <div class="container-fluid px-lg-5">
+            <button class="navbar-toggler border-0 mx-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navItla">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="navItla">
+                <ul class="navbar-nav align-items-center gap-1">
+
+                    <li class="nav-item">
+                        <a class="nav-link fw-bold text-danger px-3 link-primary" href="index.html">Inicio</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-semibold text-dark px-2 link-primary" href="#" role="button" data-bs-toggle="dropdown">Sobre ITLA</a>
+                        <ul class="dropdown-menu border-0 shadow-lg rounded-4 p-2 mt-2">
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="quienes-somos.html">Quiénes somos</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="historia.html">Historia</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Organigrama</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="rectoria.html">Rectoría</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Vicerrectoría</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Marco Legal</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Normativas académicas</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="calidad-de-gestion.html">Calidad de la gestion</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-semibold text-dark px-2 link-primary" href="#" role="button" data-bs-toggle="dropdown">Oferta Académica</a>
+                        <ul class="dropdown-menu border-0 shadow-lg rounded-4 p-2 mt-2">
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="tecnico-superior.html">Técnico Superior</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Educación Continua</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link fw-semibold text-dark px-2 link-primary" href="#">Admisiones</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold text-dark px-2 link-primary" href="#">Becas</a></li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-semibold text-dark px-2 link-primary" href="#" role="button" data-bs-toggle="dropdown">Estudiantes</a>
+                        <ul class="dropdown-menu border-0 shadow-lg rounded-4 p-2 mt-2">
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Registro</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Biblioteca</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Residencia Académica</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Vida Estudiantil</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Servicios Médicos</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Transportes</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">ILS - ITLA Language School</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Emprendetec</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-semibold text-dark px-2 link-primary" href="#" role="button" data-bs-toggle="dropdown">Docentes</a>
+                        <ul class="dropdown-menu border-0 shadow-lg rounded-4 p-2 mt-2">
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="cafe digital.html">Café Digital</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Aula Virtual</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="#">Campus virtual</a></li>
+                            <li><a class="dropdown-item rounded-3 py-2 link-primary" href="gestion.docencia.html">Gestión Docente</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link fw-semibold text-dark px-2 link-primary" href="#">ITLA Alumni</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold text-dark px-2 link-primary" href="transparencia.html">Transparencia</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold text-dark px-2 link-primary" href="contacto.html">Contactos</a></li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <div class="bg-primary text-white py-5">
+        <div class="container-fluid px-4">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-2">
+                    <li class="breadcrumb-item"><a href="index.html" class="text-white-50 text-decoration-none">Inicio</a></li>
+                    <li class="breadcrumb-item text-white active">Quiénes somos</li>
+                </ol>
+            </nav>
+            <h1 class="display-4 fw-bold text-uppercase mb-0">Quiénes somos</h1>
+        </div>
+    </div>
+    <div class="border-top border-primary border-3"></div>
+
+    <!-- SECCIÓN 1 - Quiénes somos -->
+    <section class="py-5 bg-white">
+        <div class="container-fluid px-4">
+            <div class="row g-4 align-items-center">
+                <div class="col-lg-6">
+                    <p class="text-danger fw-bold text-uppercase small mb-2">Sobre nosotros</p>
+                    <h2 class="fw-bold text-primary mb-4">Instituto Tecnológico de Las Américas</h2>
+                    <p class="mb-3 text-muted">El Instituto Tecnológico de Las Américas (ITLA) es una institución técnica de estudios superiores, fundada en el año 2000 por el Estado dominicano. Única especializada en educación tecnológica en la República Dominicana. Ha sido ganadora de diversos reconocimientos por el prestigio y calidad de sus servicios, entre ellos el Premio Nacional a la Calidad que otorga el Ministerio de Administración Pública del país, convirtiéndose en la primera institución académica en recibir el galardón.</p>
+                    <p class="mb-3 text-muted">ITLA orienta su vocación a transformar la vida de la juventud dominicana mediante una formación académica que les capacite para utilizar la tecnología como catalizador del desarrollo social y humano de los ciudadanos.</p>
+                    <p class="mb-4 text-muted">Las áreas de especialización del ITLA son: Desarrollo de Software, Redes de Información, Multimedia, Mecatrónica, Manufactura Automatizada y Seguridad Informática. Además cuenta con la Escuela de Idiomas.</p>
+                    <div class="d-flex gap-3 flex-wrap">
+                        <div class="text-center">
+                            <div class="fw-bold text-primary fs-3">2000</div>
+                            <div class="text-muted small">Año de fundación</div>
+                        </div>
+                        <div class="border-start border-2 mx-2"></div>
+                        <div class="text-center">
+                            <div class="fw-bold text-primary fs-3">6+</div>
+                            <div class="text-muted small">Áreas de especialización</div>
+                        </div>
+                        <div class="border-start border-2 mx-2"></div>
+                        <div class="text-center">
+                            <div class="fw-bold text-primary fs-3">#1</div>
+                            <div class="text-muted small">En educación tecnológica</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="bg-light rounded-4 overflow-hidden shadow-sm d-flex align-items-center justify-content-center h-100">
+                        <img src="imagenes/images.jpg"
+                             onerror="this.classList.add('d-none'); this.nextElementSibling.classList.remove('d-none'); this.nextElementSibling.classList.add('d-flex');"
+                             alt="Edificio ITLA" class="img-fluid w-100 h-100 rounded-4 object-fit-cover">
+                        <div class="text-center text-muted p-5 d-none">
+                            <i class="bi bi-building fs-1 text-primary opacity-25"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 2 - Valores institucionales -->
+    <section class="py-5 bg-light">
+        <div class="container-fluid px-4">
+            <div class="text-center mb-5">
+                <p class="text-danger fw-bold text-uppercase small mb-1">Nuestros pilares</p>
+                <h2 class="fw-bold text-primary">Valores Institucionales</h2>
+            </div>
+            <div class="row g-4">
+
+                <!-- Misión -->
+                <div class="col-md-4">
+                    <div class="card hvr-float-shadow border-0 shadow-sm h-100 rounded-4">
+                        <div class="card-body p-4">
+                            <div class="bg-primary bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center mb-3 p-3 d-inline-flex">
+                                <i class="bi bi-bullseye text-primary fs-4"></i>
+                            </div>
+                            <h5 class="fw-bold text-primary mb-3">Misión</h5>
+                            <p class="text-muted mb-0">Formar profesionales de excelencia en tecnologías avanzadas, a través de una educación de calidad orientada a los desafíos globales, que fomente la innovación, el emprendimiento y la integridad, dando cumplimiento a las leyes y regulaciones, que contribuyen al desarrollo sostenible y competitivo de la República Dominicana.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Visión -->
+                <div class="col-md-4">
+                    <div class="card hvr-float-shadow border-0 shadow-sm h-100 rounded-4">
+                        <div class="card-body p-4">
+                            <div class="bg-primary bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center mb-3 p-3 d-inline-flex">
+                                <i class="bi bi-eye text-primary fs-4"></i>
+                            </div>
+                            <h5 class="fw-bold text-primary mb-3">Visión</h5>
+                            <p class="text-muted mb-0">Ser referente en la formación de profesionales especializados en alta tecnología, con egresados destacados por sus aportes en innovación e investigación, capaces de desarrollar soluciones tecnológicas efectivas y sostenibles, manteniendo altos estándares de calidad y actuando con responsabilidad ética, social y profesional, conforme a los principios y estándares reconocidos a nivel nacional e internacional.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Valores -->
+                <div class="col-md-4">
+                    <div class="card hvr-float-shadow border-0 shadow-sm h-100 rounded-4">
+                        <div class="card-body p-4">
+                            <div class="bg-primary bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center mb-3 p-3 d-inline-flex">
+                                <i class="bi bi-stars text-primary fs-4"></i>
+                            </div>
+                            <h5 class="fw-bold text-primary mb-3">Valores</h5>
+                            <ul class="list-unstyled mb-0">
+                                <li class="d-flex align-items-center gap-2 py-2 border-bottom"><i class="bi bi-check-circle-fill text-danger small"></i> <span class="text-muted">Excelencia</span></li>
+                                <li class="d-flex align-items-center gap-2 py-2 border-bottom"><i class="bi bi-check-circle-fill text-danger small"></i> <span class="text-muted">Equidad</span></li>
+                                <li class="d-flex align-items-center gap-2 py-2 border-bottom"><i class="bi bi-check-circle-fill text-danger small"></i> <span class="text-muted">Responsabilidad</span></li>
+                                <li class="d-flex align-items-center gap-2 py-2 border-bottom"><i class="bi bi-check-circle-fill text-danger small"></i> <span class="text-muted">Respeto</span></li>
+                                <li class="d-flex align-items-center gap-2 py-2 border-bottom"><i class="bi bi-check-circle-fill text-danger small"></i> <span class="text-muted">Compromiso</span></li>
+                                <li class="d-flex align-items-center gap-2 py-2 border-bottom"><i class="bi bi-check-circle-fill text-danger small"></i> <span class="text-muted">Integridad</span></li>
+                                <li class="d-flex align-items-center gap-2 py-2"><i class="bi bi-check-circle-fill text-danger small"></i> <span class="text-muted">Transparencia</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 3 - Banner + Objetivos de calidad -->
+    <section class="py-0">
+        <div class="bg-primary d-flex align-items-center justify-content-center overflow-hidden min-vh-50">
+            <img src="imagenes/FOTO-ITLA-Nota-de-Prensa-inicio-del-Diplomado.jpg"
+                 onerror="this.classList.add('d-none'); this.nextElementSibling.classList.remove('d-none'); this.nextElementSibling.classList.add('d-flex');"
+                 alt="Banner ITLA" class="img-fluid w-100 h-100 object-fit-cover opacity-75">
+        </div>
+    </section>
+
+    <section class="py-5 bg-white">
+        <div class="container-fluid px-4">
+            <div class="text-center mb-5">
+                <p class="text-danger fw-bold text-uppercase small mb-1">Nuestro compromiso</p>
+                <h2 class="fw-bold text-primary">Objetivos de Calidad</h2>
+            </div>
+            <div class="row g-3">
+
+                <div class="col-md-6">
+                    <div class="card hvr-float-shadow border-0 shadow-sm rounded-4 h-100">
+                        <div class="card-body p-4 d-flex gap-3">
+                            <i class="bi bi-check-circle-fill text-primary fs-4 flex-shrink-0 mt-1"></i>
+                            <span class="text-muted">Satisfacer las expectativas de los clientes de los diversos programas tecnológicos en un 95%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card hvr-float-shadow border-0 shadow-sm rounded-4 h-100">
+                        <div class="card-body p-4 d-flex gap-3">
+                            <i class="bi bi-check-circle-fill text-primary fs-4 flex-shrink-0 mt-1"></i>
+                            <span class="text-muted">Cumplir con los requisitos legales y de las normas de referencias ISO 9001:2015 en un 95%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card hvr-float-shadow border-0 shadow-sm rounded-4 h-100">
+                        <div class="card-body p-4 d-flex gap-3">
+                            <i class="bi bi-check-circle-fill text-primary fs-4 flex-shrink-0 mt-1"></i>
+                            <div class="text-muted">
+                                <p class="mb-1">Cumplir con las expectativas y necesidades de las partes interesadas</p>
+                                <ul class="small mb-0">
+                                    <li>Índice de satisfacción estudiantil: 90%</li>
+                                    <li>Índice de satisfacción de las partes interesadas externas (empleadores, aliados): 85%</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card hvr-float-shadow border-0 shadow-sm rounded-4 h-100">
+                        <div class="card-body p-4 d-flex gap-3">
+                            <i class="bi bi-check-circle-fill text-primary fs-4 flex-shrink-0 mt-1"></i>
+                            <div class="text-muted">
+                                <p class="mb-1">Garantizar la mejora contínua de los procesos académicos y administrativos</p>
+                                <ul class="small mb-0">
+                                    <li>Tasa de cumplimiento de planes de mejora: 90% de cierres</li>
+                                    <li>Tiempo promedio de respuesta a solicitudes académicas y administrativas: cumplimiento de los atributos de la carta compromiso.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12">
+                    <div class="card hvr-float-shadow border-0 shadow-sm rounded-4">
+                        <div class="card-body p-4 d-flex gap-3">
+                            <i class="bi bi-check-circle-fill text-primary fs-4 flex-shrink-0 mt-1"></i>
+                            <div class="text-muted">
+                                <p class="mb-1">Fomentar prácticas sostenibles y éticas</p>
+                                <ul class="small mb-0">
+                                    <li>Promover cultura de prácticas sostenibles con Porcentaje de procesos administrativos que integran prácticas sostenibles (ahorro energético, reducción de papel, etc.).</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 4 - Video institucional + Himno -->
+    <section class="py-5 bg-light">
+        <div class="container-fluid px-4">
+            <div class="row g-5 align-items-start">
+
+                <!-- VIDEO INSTITUCIONAL -->
+                <div class="container my-5">
+                    <div class="mb-5">
+                        <h2 class="fw-semibold m-0 text-dark fs-4">Video Institucional</h2>
+                        <div style="width: 40px; height: 3px; background-color: #d9534f;" class="mt-2"></div>
+                    </div>
+                    <div class="row justify-content-center">
+                        <div class="col-lg-10">
+                            <div class="ratio ratio-16x9 shadow-lg rounded-4 overflow-hidden">
+                                <iframe
+                                    src="https://www.youtube.com/embed/FCigbF2J6tc"
+                                    title="Video Institucional"
+                                    allowfullscreen>
+                                </iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- HIMNO -->
+                <div class="col-lg-5">
+                    <p class="text-danger fw-bold text-uppercase small mb-1">Identidad</p>
+                    <h2 class="fw-bold text-primary mb-4">Himno Institucional</h2>
+                    <div class="card hvr-float-shadow border-0 shadow-sm rounded-4">
+                        <div class="card-body p-4 text-center text-muted lh-lg">
+                            <p>En las alas de este sueño,<br>Ven y súbete a volar,<br>Hasta un mundo sin fronteras<br>Que tú mismo forjarás.</p>
+                            <p>Ni tu raza ni quien eres,<br>Te impiden comenzar,<br>Sólo importa cuánto quieres<br>y hasta donde puedes dar.</p>
+                            <p>El futuro está en tus manos,<br>Ya se puede ver su luz,<br>El futuro ya está cerca<br>Es el ITLA, lo eres tú.</p>
+                            <p>Siempre al frente, siempre arriba,<br>Siempre dando lo mejor,<br>Llegaremos a la cima<br>Para honrar nuestra nación.</p>
+                            <p class="mb-0">El futuro está en tus manos,<br>Ya se puede ver su luz,<br>El futuro ya está cerca,<br>Es el ITLA, lo eres tú.</p>
+                        </div>
+                    </div>
+
+                    <!-- Escudo -->
+                    <div class="card hvr-float-shadow border-0 shadow-sm rounded-4 mt-3 bg-white d-flex align-items-center justify-content-center p-4 h-100">
+                        <img src="imagenes/escudo-ITLA.webp"
+                             onerror="this.classList.add('d-none'); this.nextElementSibling.classList.remove('d-none'); this.nextElementSibling.classList.add('d-flex');"
+                             alt="Escudo ITLA" class="img-fluid p-3 h-100 object-fit-contain">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-5 bg-dark text-white text-center">
+        <div class="container-fluid px-4">
+            <p class="fs-4 fw-light mb-1">¡Tu futuro profesional empieza aquí!</p>
+            <h2 class="fw-bold mb-4">Sé parte del ITLA</h2>
+            <a href="#" class="btn btn-primary hvr-grow-shadow btn-lg fw-bold px-5">INSCRÍBETE</a>
+        </div>
+    </section>
+<footer>
+
+        <!-- Franja superior -->
+        <div class="bg-primary text-white py-4">
+            <div class="container">
+                <div class="row align-items-center g-3">
+                    <div class="col-lg-6">
+                        <a href="index.html">
+                            <img src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png" alt="ITLA" height="50">
+                        </a>
+                        <p class="mb-0 opacity-75 small mt-2">Instituto Tecnológico de Las Américas - Formando el talento del futuro</p>
+                    </div>
+                    <div class="col-lg-6 text-lg-end">
+                        <span class="text-white-50 small fw-semibold me-3 text-uppercase">Síguenos</span>
+                        <a href="#" class="btn btn-light btn-sm rounded-circle me-1"><i class="bi bi-facebook text-primary"></i></a>
+                        <a href="#" class="btn btn-light btn-sm rounded-circle me-1"><i class="bi bi-youtube text-danger"></i></a>
+                        <a href="#" class="btn btn-light btn-sm rounded-circle me-1"><i class="bi bi-twitter-x text-dark"></i></a>
+                        <a href="#" class="btn btn-light btn-sm rounded-circle"><i class="bi bi-instagram text-danger"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Franja media -->
+        <div class="bg-dark text-white py-5">
+            <div class="container">
+                <div class="row g-4">
+
+                    <div class="col-lg-4 col-md-6">
+                        <div class="d-flex align-items-center gap-2 mb-3">
+                            <span class="badge bg-primary rounded-2 p-2"><i class="bi bi-info-circle-fill fs-6"></i></span>
+                            <h6 class="fw-bold text-white mb-0 text-uppercase">Conócenos</h6>
+                        </div>
+                        <p class="text-white-50 small lh-lg">
+                            El Instituto Tecnológico de las Américas (ITLA) es una institución educativa de la República Dominicana que ofrece formación técnica y tecnológica en áreas como desarrollo de software, redes y mecatrónica, con un enfoque práctico y actualizado.
+                        </p>
+                    </div>
+
+                    <div class="col-lg-2 col-md-6">
+                        <div class="d-flex align-items-center gap-2 mb-3">
+                            <span class="badge bg-success rounded-2 p-2"><i class="bi bi-telephone-fill fs-6"></i></span>
+                            <h6 class="fw-bold text-white mb-0 text-uppercase">Contáctanos</h6>
+                        </div>
+                        <ul class="list-unstyled">
+                            <li class="mb-2">
+                                <a href="tel:8097384852" class="text-white-50 text-decoration-none small">
+                                    <i class="bi bi-telephone me-1"></i>(809)-738-4852
+                                </a>
+                            </li>
+                            <li class="mb-2">
+                                <a href="tel:8097932557" class="text-white-50 text-decoration-none small">
+                                    <i class="bi bi-telephone me-1"></i>(809)-793-2557
+                                </a>
+                            </li>
+                            <li>
+                                <a href="mailto:info@itla.edu.do" class="text-white-50 text-decoration-none small">
+                                    <i class="bi bi-envelope me-1"></i>info@itla.edu.do
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="d-flex align-items-center gap-2 mb-3">
+                            <span class="badge bg-warning text-dark rounded-2 p-2"><i class="bi bi-geo-alt-fill fs-6"></i></span>
+                            <h6 class="fw-bold text-white mb-0 text-uppercase">Búscanos</h6>
+                        </div>
+                        <p class="text-white-50 small lh-lg mb-3">
+                            <i class="bi bi-pin-map-fill me-1 text-warning"></i>
+                            Autopista Las Américas, Km. 27, PCSD, La Caleta, Boca Chica 11606, R.D.
+                        </p>
+                        <a href="https://maps.app.goo.gl/hzfwX3iEEz2r7weJA" class="btn btn-outline-warning btn-sm rounded-pill px-3">
+                            <i class="bi bi-map me-1"></i> Ver en mapa
+                        </a>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="d-flex align-items-center gap-2 mb-3">
+                            <span class="badge bg-danger rounded-2 p-2"><i class="bi bi-newspaper fs-6"></i></span>
+                            <h6 class="fw-bold text-white mb-0 text-uppercase">Infórmate</h6>
+                        </div>
+                        <ul class="list-unstyled">
+                            <li class="mb-2">
+                                <a href="#" class="text-white-50 text-decoration-none small d-flex align-items-center gap-2">
+                                    <i class="bi bi-chevron-right text-danger"></i> Términos de Uso
+                                </a>
+                            </li>
+                            <li class="mb-2">
+                                <a href="#" class="text-white-50 text-decoration-none small d-flex align-items-center gap-2">
+                                    <i class="bi bi-chevron-right text-danger"></i> Política de Privacidad
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white-50 text-decoration-none small d-flex align-items-center gap-2">
+                                    <i class="bi bi-chevron-right text-danger"></i> Preguntas Frecuentes
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Franja inferior -->
+        <div class="bg-black text-white py-3">
+            <div class="container">
+                <p class="mb-0 text-white-50 small">
+                    © 2026 <span class="text-white fw-semibold">ITLA</span> - Todos los Derechos Reservados.
+                </p>
+            </div>
+        </div>
+
+    <!-- CERTIFICACIONES -->
+    <section class="bg-white py-5 border-top border-2 border-primary">
+        <div class="container">
+
+            <div class="text-center mb-4">
+                <span class="badge bg-primary-subtle text-primary fw-semibold px-3 py-2 mb-2">Reconocimientos</span>
+                <h4 class="fw-bold text-dark mt-1">Certificaciones obtenidas</h4>
+                <p class="text-secondary small">Avales que respaldan nuestra excelencia institucional y digital</p>
+            </div>
+
+            <div class="row g-3 justify-content-center align-items-center">
+
+                <div class="col-6 col-md-2 text-center">
+                    <a href="https://nortic.ogtic.gob.do/instituciones/ITLA" target="_blank">
+                        <iframe src="https://be.nortic.ogtic.gob.do/StampProcesses/Stamp/180"
+                                title="Sello NORTIC A2" width="100" height="100"
+                                class="border-0 bg-white rounded"></iframe>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-2 text-center">
+                    <a href="https://nortic.ogtic.gob.do/instituciones/ITLA" target="_blank">
+                        <iframe src="https://be.nortic.ogtic.gob.do/StampProcesses/Stamp/179"
+                                title="Sello NORTIC A3" width="100" height="100"
+                                class="border-0 bg-white rounded"></iframe>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-2 text-center">
+                    <a href="https://nortic.ogtic.gob.do/instituciones/ITLA" target="_blank">
+                        <iframe src="https://be.nortic.ogtic.gob.do/StampProcesses/Stamp/182"
+                                title="Sello NORTIC A4" width="100" height="100"
+                                class="border-0 bg-white rounded"></iframe>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-2 text-center">
+                    <a href="https://nortic.ogtic.gob.do/instituciones/ITLA" target="_blank">
+                        <iframe src="https://be.nortic.ogtic.gob.do/StampProcesses/Stamp/181"
+                                title="Sello NORTIC E1" width="100" height="100"
+                                class="border-0 bg-white rounded"></iframe>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-2 text-center">
+                    <a href="https://nortic.ogtic.gob.do/instituciones/ITLA" target="_blank">
+                        <iframe src="https://be.nortic.ogtic.gob.do/StampProcesses/Stamp/645"
+                                title="Sello NORTIC A5" width="100" height="100"
+                                class="border-0 bg-white rounded"></iframe>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-2">
+                    <img src="imagenes/LOGO-ISO-INDOCAL.webp" class="img-fluid opacity-100" alt="ISO INDOCAL">
+                </div>
+
+            </div>
+        </div>
+    </section>
+  </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
